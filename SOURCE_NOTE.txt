@@ -1,0 +1,7 @@
+Source note
+
+I selected https://quotes.toscrape.com/ because it is a public practice website made for learning web scraping. The project guide identifies it as a safe source for the main exercise.
+
+The program reads only the public quote pages. It does not sign in, access private pages or collect personal account information. It uses a descriptive User-Agent, a request timeout and a one-second delay between page requests.
+
+The JSON and text output files in this folder are starter files. I run scraper.py to collect the current results and fill those files before submitting the final output.

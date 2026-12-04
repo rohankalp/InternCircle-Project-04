@@ -1,0 +1,18 @@
+Example terminal output format
+(The exact totals and summary can change when the website content changes.)
+
+Starting quote scraper.
+Source: https://quotes.toscrape.com/
+The program waits one second between page requests.
+Reading: https://quotes.toscrape.com/
+Quotes found on this page: [number]
+Reading: https://quotes.toscrape.com/page/2/
+Quotes found on this page: [number]
+...
+========== SCRAPING SUMMARY ==========
+Total quotes collected: [total]
+Most quoted author: [author] ([count] quotes)
+Most common tag: [tag] ([count] uses)
+
+JSON saved to: quotes.json
+Text saved to: quotes.txt
